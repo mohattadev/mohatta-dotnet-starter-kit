@@ -1,0 +1,26 @@
+{
+  "name": "mohatta-dotnet-starter-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": ".NET starter kit for web, desktop and mobile apps with AI coding assistants (in progress)",
+  "scripts": {
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohattadev/mohatta-dotnet-starter-kit.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mohattadev/mohatta-dotnet-starter-kit/issues"
+  },
+  "homepage": "https://github.com/mohattadev/mohatta-dotnet-starter-kit#readme",
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "husky": "^9.1.7"
+  }
+}
